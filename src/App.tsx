@@ -7,7 +7,10 @@ export default function App() {
     <>
       <nav className="navbar">
         <div className="container">
-          <Link className="navbar-brand fw-semibold" to="/">ReelTalk</Link>
+          <Link className="navbar-brand fw-semibold d-flex align-items-center gap-2" to="/">
+            <img src="/reeltalk-logo.svg" alt="" height="40" />
+            <span className="brand-text">ReelTalk</span>
+          </Link>
         </div>
       </nav>
 

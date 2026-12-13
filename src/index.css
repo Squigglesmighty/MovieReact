@@ -60,10 +60,13 @@ a {
   font-weight: 800;
   font-size: 1.4rem;
   letter-spacing: -0.02em;
+}
+
+.brand-text {
   background: linear-gradient(90deg, #fff, #c4a1ff);
   background-clip: text;
   -webkit-background-clip: text;
-  color: transparent !important;
+  color: transparent;
 }
 
 .card {
